@@ -1,3 +1,6 @@
+* https://github.com/odrotbohm/moduliths/releases/tag/1.1.0-M1[Changelog for M1]
+
+
 == 1.1 M1
 
 === Pluggable strategies to detect module base packages
