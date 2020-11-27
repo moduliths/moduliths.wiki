@@ -1,6 +1,6 @@
 == New and Noteworthy
 
-* https://github.com/odrotbohm/moduliths/wiki/What's-new-in-1.1%3F[What's new in 1.1?]
+* https://github.com/odrotbohm/moduliths/wiki/What's-new-in-1.1?[What's new in 1.1?]
 
 == Documentation
 
